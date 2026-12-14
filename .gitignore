@@ -24,3 +24,4 @@ Packages/*/.swiftpm/
 *.env
 .env*
 !.env.example
+/.worktrees/
